@@ -44,7 +44,7 @@ export default function WeddingInvitation() {
   })
 
   // Wedding date
-  const weddingDate = new Date("2025-08-28T08:00:00")
+  const weddingDate = new Date("2026-09-19T08:00:00")
 
   // Initialize floating hearts on client side only
   useEffect(() => {
@@ -78,11 +78,11 @@ export default function WeddingInvitation() {
   // ===== KONFIGURASI LOKASI =====
   const weddingLocation: LocationData = {
     name: "Kediaman Mempelai Wanita",
-    address: "Jeruklegi, RT01/RW05, Katongan, Nglipar, Gunungkidul",
-    googleMapsUrl: "https://maps.app.goo.gl/RdTDu9zscmAT4fhv9",
+    address: "Monggol, RT 03/RW 08, Monggol, Saptosari, Gunungkidul, Yogyakarta.",
+    googleMapsUrl: "https://maps.app.goo.gl/PiDBwgLE473AZo5L7",
     coordinates: {
-      lat: -7.863848692333188,
-      lng: 110.663056256334,
+      lat: -8.041057338095268,
+      lng: 110.54227181349341,
     },
   }
 
@@ -99,11 +99,11 @@ export default function WeddingInvitation() {
 
   // Add to calendar function
   const addToCalendar = () => {
-    const startDate = "20250828T020000Z"
-    const endDate = "20250828T060000Z"
-    const title = "Pernikahan Eva & Anang"
+    const startDate = "20260919T080000Z"
+    const endDate = "20260919T120000Z"
+    const title = "Pernikahan Lulu & Rahman"
     const details = "Akaad dan Repsepsi :Kediaman Mempelai Wanita"
-    const location = "Jeruklegi, Katongan, Nglipar, Gunungkidul"
+    const location = "Monggol, RT 03/RW 08, Monggol, Saptosari, Gunungkidul, Yogyakarta."
 
     const googleCalendarUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
       title,
@@ -157,18 +157,18 @@ export default function WeddingInvitation() {
             {/* Couple Photo */}
             <div className="w-48 h-48 md:w-64 md:h-64 mx-auto mb-8 rounded-full overflow-hidden border-4 border-rose-300/50 shadow-2xl animate-scale-in">
               <Image
-                src="/images/couple/depan.jpg"
-                alt="Eva & Anang"
+                src="/images/couple/foto_1.jpeg"
+                alt="Lulu & Rahman"
                 width={256}
                 height={256}
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </div>
 
-            <h2 className="text-5xl md:text-7xl font-serif text-white mb-4 animate-slide-in-right">Eva & Anang</h2>
+            <h2 className="text-5xl md:text-7xl font-serif text-white mb-4 animate-slide-in-right">Lulu & Rahman</h2>
 
             <p className="text-rose-200 text-lg md:text-xl mb-8 font-light animate-fade-in delay-500">
-              Kamis, 28 Agustus 2025
+              Sabtu, 19 September 2026
             </p>
 
             <Button
@@ -205,18 +205,18 @@ export default function WeddingInvitation() {
     <div className="min-h-screen bg-gradient-to-b from-rose-50 to-pink-50 animate-fade-in">
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-rose-100 via-pink-50 to-rose-50">
-        <div className="absolute inset-0 bg-[url('/images/couple/bg.jpg')] bg-cover bg-center opacity-10"></div>
+        <div className="absolute inset-0 bg-[url('/images/couple/foto_2.jpeg')] bg-cover bg-center opacity-10"></div>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto animate-slide-up">
           <div className="mb-8">
             <Heart className="w-16 h-16 text-rose-500 mx-auto mb-6 animate-pulse" />
-            <h1 className="text-6xl md:text-8xl font-serif text-rose-800 mb-4 animate-slide-in-left">Eva & Anang</h1>
+            <h1 className="text-6xl md:text-8xl font-serif text-rose-800 mb-4 animate-slide-in-left">Lulu & Rahman</h1>
             <div className="w-32 h-1 bg-rose-400 mx-auto mb-6 animate-expand"></div>
             <p className="text-xl md:text-2xl text-rose-600 mb-8 font-light animate-fade-in delay-300">
               Dengan penuh sukacita, kami mengundang Anda untuk merayakan hari bahagia kami
             </p>
             <div className="flex items-center justify-center gap-4 text-rose-700 animate-slide-in-right delay-500">
               <Calendar className="w-6 h-6" />
-              <span className="text-lg font-medium">Kamis, 28 Agustus 2025</span>
+              <span className="text-lg font-medium">Sabtu, 19 September 2026</span>
             </div>
           </div>
         </div>
@@ -266,19 +266,19 @@ export default function WeddingInvitation() {
               <CardHeader className="text-center">
                 <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-rose-200 transform hover:rotate-6 transition-transform duration-300">
                   <Image
-                    src="/images/couple/cewek.jpg"
-                    alt="Eva"
+                    src="/images/couple/cewe.jpeg"
+                    alt="Lulu"
                     width={128}
                     height={128}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <CardTitle className="text-2xl font-serif text-rose-800">Eva Ismanida</CardTitle>
-                <CardDescription className="text-rose-600">Putri dari Bapak Mujianto & Ibu Marsinah</CardDescription>
+                <CardTitle className="text-2xl font-serif text-rose-800">Lulu Laily Aji Warani, S.Farm</CardTitle>
+                <CardDescription className="text-rose-600">Putri dari Bapak Ari Aji Sujatmika(Jogoboyo) & Ibu Warsilah, S.Pd</CardDescription>
               </CardHeader>
               <CardContent className="text-center">
                 <p className="text-gray-600 leading-relaxed">
-                  Jeruklegi, RT 01/RW 05, Katongan, Nglipar, Gunungkidul, Yogyakarta.
+                  Monggol, RT 03/RW 08, Monggol, Saptosari, Gunungkidul, Yogyakarta.
                 </p>
               </CardContent>
             </Card>
@@ -287,19 +287,19 @@ export default function WeddingInvitation() {
               <CardHeader className="text-center">
                 <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-rose-200 transform hover:rotate-6 transition-transform duration-300">
                   <Image
-                    src="/images/couple/cowok.jpg"
-                    alt="Anang"
+                    src="/images/couple/cowo.jpeg"
+                    alt="Rahman"
                     width={128}
                     height={128}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <CardTitle className="text-2xl font-serif text-rose-800">Anang Ariwibowo</CardTitle>
-                <CardDescription className="text-rose-600">Putra dari Bapak Sumaryo (Alm) & Ibu Sutarni</CardDescription>
+                <CardTitle className="text-2xl font-serif text-rose-800">Rahman Hakim Muzaqi, S.Pd</CardTitle>
+                <CardDescription className="text-rose-600">Putra dari Bapak Drs. Suprabawa & Ibu Isma Hidayati, S.Pd.I</CardDescription>
               </CardHeader>
               <CardContent className="text-center">
                 <p className="text-gray-600 leading-relaxed">
-                  Jeruklegi, RT 01/RW 05, Katongan, Nglipar, Gunungkidul, Yogyakarta.
+                  Boros Lor, RT 01/RW 05, Monggol, Saptosari, Gunungkidul, Yogyakarta.
                 </p>
               </CardContent>
             </Card>
@@ -326,17 +326,17 @@ export default function WeddingInvitation() {
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center gap-3 transform hover:translate-x-2 transition-transform duration-300">
                   <Calendar className="w-5 h-5 text-rose-500" />
-                  <span>Kamis, 28 Agustus 2025</span>
+                  <span>Sabtu, 19 September 2026</span>
                 </div>
                 <div className="flex items-center gap-3 transform hover:translate-x-2 transition-transform duration-300">
                   <Clock className="w-5 h-5 text-rose-500" />
-                  <span>09:00 WIB</span>
+                  <span>10:00 WIB</span>
                 </div>
                 <div className="flex items-start gap-3 transform hover:translate-x-2 transition-transform duration-300">
                   <MapPin className="w-5 h-5 text-rose-500 mt-1" />
                   <div>
                     <p className="font-medium">Kediaman Mempelai Wanita</p>
-                    <p className="text-sm text-gray-600">Jeruklegi, RT 01/RW 05, Katongan, Nglipar, Gunungkidul, Yogyakarta.</p>
+                    <p className="text-sm text-gray-600">Monggol, RT 03/RW 08, Monggol, Saptosari, Gunungkidul, Yogyakarta.</p>
                   </div>
                 </div>
               </CardContent>
@@ -352,17 +352,17 @@ export default function WeddingInvitation() {
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center gap-3 transform hover:translate-x-2 transition-transform duration-300">
                   <Calendar className="w-5 h-5 text-rose-500" />
-                  <span>Kamis, 28 Agustus 2025</span>
+                  <span>Jumat, 18 September 2026</span>
                 </div>
                 <div className="flex items-center gap-3 transform hover:translate-x-2 transition-transform duration-300">
                   <Clock className="w-5 h-5 text-rose-500" />
-                  <span>10:00 - Selesai WIB</span>
+                  <span>15:00 - 17:00 WIB</span>
                 </div>
                 <div className="flex items-start gap-3 transform hover:translate-x-2 transition-transform duration-300">
                   <MapPin className="w-5 h-5 text-rose-500 mt-1" />
                   <div>
                     <p className="font-medium">Kediaman Mempelai Wanita</p>
-                    <p className="text-sm text-gray-600">Jeruklegi, RT 01/RW 05, Katongan, Nglipar, Gunungkidul, Yogyakarta.</p>
+                    <p className="text-sm text-gray-600">Monggol, RT 03/RW 08, Monggol, Saptosari, Gunungkidul, Yogyakarta.</p>
                   </div>
                 </div>
               </CardContent>
@@ -387,7 +387,7 @@ export default function WeddingInvitation() {
                 style={{ animationDelay: `${i * 100}ms` }}
               >
                 <Image
-                  src={`/images/gallery/gallery-${i}.jpg`}
+                  src={`/images/gallery/gallery-${i}.jpeg`}
                   alt={`Gallery ${i}`}
                   width={300}
                   height={300}
@@ -400,39 +400,31 @@ export default function WeddingInvitation() {
       </section>
 
       {/* Gift Section */}
-      <section className="py-20 px-4 bg-white/50 ">
+      <section className="py-28 px-4 bg-white/50">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl font-serif text-rose-800 mb-4">Amplop Digital</h2>
+            <h2 className="text-5xl font-serif text-rose-800 mb-4">Orang Tua Mempelai Wanita</h2>
             <div className="w-24 h-1 bg-rose-400 mx-auto mb-4 animate-expand"></div>
-            <p className="text-gray-600">Doa restu Anda adalah hadiah yang sangat berarti bagi kami</p>
           </div>
 
-          <div className="grid md:grid-cols-1 gap-8">
-            <Card className="bg-white border-rose-200 shadow-lg transform hover:scale-105 hover:shadow-xl transition-all duration-500 animate-slide-in-left">
-              <CardHeader className="text-center">
-                <Gift className="w-12 h-12 text-rose-500 mx-auto mb-4 animate-bounce" />
-                <CardTitle className="text-xl font-serif text-rose-800">Mandiri</CardTitle>
-              </CardHeader>
-              <CardContent className="text-center space-y-2">
-                <p className="text-2xl font-mono font-bold text-gray-800">1370024396620</p>
-                <p className="text-gray-600">Eva Ismanida</p>
-                <Button
-                  variant="outline"
-                  className="mt-4 bg-white text-rose-600 border-rose-300 hover:bg-rose-50 transform hover:scale-105 transition-all duration-300"
-                  onClick={() => navigator.clipboard.writeText("1370024396620")}
-                >
-                  Salin Nomor Rekening
-                </Button>
+          <div className="flex justify-center">
+            <Card className="bg-white border-rose-200 shadow-lg transform hover:scale-105 hover:shadow-xl transition-all duration-500 animate-slide-in-left max-w-lg w-full">
+              <CardContent className="text-center pt-12 pb-10 px-8 space-y-6">
+                <img
+                  src="/images/couple/orang_tua.jpeg"
+                  alt="Orang Tua Mempelai Wanita"
+                  className="w-64 h-64 rounded-full object-cover mx-auto border-4 border-rose-200 shadow-md"
+                />
+                <p className="text-xl text-gray-700 leading-relaxed">
+                  Bapak Ari Aji Sujatmika (Jogoboyo) &amp; Ibu Warsilah, S.Pd
+                </p>
               </CardContent>
             </Card>
-
           </div>
         </div>
-      </section>
-
+      </section>>
       {/* Location Section - Replacing Contact Section */}
-      <section className="py-20 px-4">
+      <section className="py-20 px-4  bg-white/50 ">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl font-serif text-rose-800 mb-4">Lokasi Acara</h2>
@@ -451,8 +443,8 @@ export default function WeddingInvitation() {
                 <div className="text-center space-y-3">
                   <div className="bg-rose-50 p-4 rounded-lg">
                     <p className="font-semibold text-rose-800 mb-2">Jadwal Acara:</p>
-                    <p className="text-gray-700">🕰️ Akad Nikah: 08:00 - 10:00 WIB</p>
-                    <p className="text-gray-700">🎉 Resepsi: 11:00 - 15:00 WIB</p>
+                    <p className="text-gray-700">🕰️ Akad Nikah: 10:00 - Selesai WIB</p>
+                    <p className="text-gray-700">🎉 Resepsi: 15:00 - 17:00 WIB</p>
                   </div>
 
                   <div className="flex flex-col gap-2">
@@ -511,14 +503,14 @@ export default function WeddingInvitation() {
       <footer className="py-12 px-4 bg-rose-800 text-white">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
           <Heart className="w-8 h-8 mx-auto mb-4 text-rose-200 animate-pulse" />
-          <h3 className="text-2xl font-serif mb-4">Eva & Anang</h3>
+          <h3 className="text-2xl font-serif mb-4">Lulu & Rahman</h3>
           <p className="text-rose-200 mb-4">
             "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri,
             supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan sayang."
           </p>
           <p className="text-sm text-rose-300">QS. Ar-Rum: 21</p>
           <div className="mt-8 pt-8 border-t border-rose-700">
-            <p className="text-rose-300">© 2025 - Dibuat dengan ❤️ untuk Eva & Anang</p>
+            <p className="text-rose-300">© 2026 - zanwebsite</p>
           </div>
         </div>
       </footer>

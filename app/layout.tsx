@@ -6,12 +6,12 @@ import "./globals.css"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Undangan Pernikahan Eva & Anang",
-  description: "Undangan pernikahan digital untuk Eva & Anang - 28 Agustus 2025",
-  keywords: "undangan pernikahan, wedding invitation, Eva, Anang",
+  title: "Undangan Pernikahan Lulu & Rahman",
+  description: "Undangan pernikahan digital untuk Lulu & Rahman - 19 September 2026",
+  keywords: "undangan pernikahan, wedding invitation, Lulu, Rahman",
   authors: [{ name: "Wedding Team" }],
   openGraph: {
-    title: "Undangan Pernikahan Eva & Anang",
+    title: "Undangan Pernikahan Lulu & Rahman",
     description: "Dengan penuh sukacita, kami mengundang Anda untuk merayakan hari bahagia kami",
     type: "website",
   },
