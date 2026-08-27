@@ -422,7 +422,7 @@ export default function WeddingInvitation() {
             </Card>
           </div>
         </div>
-      </section>>
+      </section>
       {/* Location Section - Replacing Contact Section */}
       <section className="py-20 px-4  bg-white/50 ">
         <div className="max-w-4xl mx-auto">
