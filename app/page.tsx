@@ -168,7 +168,7 @@ export default function WeddingInvitation() {
             <h2 className="text-5xl md:text-7xl font-serif text-white mb-4 animate-slide-in-right">Lulu & Zaqi</h2>
 
             <p className="text-rose-200 text-lg md:text-xl mb-8 font-light animate-fade-in delay-500">
-              Sabtu, 19 September 2026
+              Jumat, 18 September 2026
             </p>
 
             <Button
@@ -216,7 +216,7 @@ export default function WeddingInvitation() {
             </p>
             <div className="flex items-center justify-center gap-4 text-rose-700 animate-slide-in-right delay-500">
               <Calendar className="w-6 h-6" />
-              <span className="text-lg font-medium">Sabtu, 19 September 2026</span>
+              <span className="text-lg font-medium">Jumat, 18 September 2026</span>
             </div>
           </div>
         </div>
